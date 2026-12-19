@@ -1,4 +1,4 @@
-# yt-skill-it
+# yt-skill-it-gb
 
 Parole chiave italiane per la skill `yt-script` di
 [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill).
